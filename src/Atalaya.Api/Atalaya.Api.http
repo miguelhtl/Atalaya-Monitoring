@@ -1,0 +1,6 @@
+@Atalaya.Api_HostAddress = http://localhost:5179
+
+GET {{Atalaya.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
