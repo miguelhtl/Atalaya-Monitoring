@@ -17,15 +17,15 @@ public class EventsController : ControllerBase
     {
         var ev = new Event
         {
-            EventId = request.EventId,
+            EventId = request.EventId!.Value,
             SystemId = TemporarysystemId,
-            Kind = request.Kind,
+            Kind = request.Kind!.Value,
             Name = request.Name,
             Value = request.Value,
             Unit = request.Unit,
             State = request.State,
             Payload = request.Payload?.GetRawText(),
-            OccurredAt = request.OccurredAt,
+            OccurredAt = request.OccurredAt!.Value,
             ReceivedAt = DateTimeOffset.UtcNow
         };
 
